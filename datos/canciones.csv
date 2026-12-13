@@ -33,7 +33,7 @@ Out of Touch,3,5,4,3,3,3,3,2,4,4
 Sea of Love,1,5,2,3,4,1,4,4,5,5
 1979,3,4,4,2,3,3,3,2,3,4
 Jane,4,4,3,2,4,2,3,3,3,4
-Con el corazón en la mano,2,4,4,2,3,3,2,1,3,4
+Con el corazÃ³n en la mano,2,4,4,2,3,3,2,1,3,4
 He sabido,2,4,3,3,3,2,2,2,3,5
 Dulcemente enamorada,3,5,4,2,4,3,3,2,2,4
 Manto estelar,1,3,2,4,3,4,4,3,3,4
@@ -41,12 +41,12 @@ No hace falta,1,5,1,3,5,3,3,3,5,5
 Is this Love,2,5,4,4,5,2,4,3,5,5
 Corazones invencibles,1,4,1,1,4,2,3,2,4,5
 Mercedes Benz,1,4,1,0,4,0,0,2,3,5
-Adelante Corazón,3,4,1,3,4,4,4,2,4,5
+Adelante CorazÃ³n,3,4,1,3,4,4,4,2,4,5
 Las mil y una noches,2,5,2,2,3,3,3,2,4,4
 Ciega Sordomuda,3,4,3,2,4,2,3,3,4,5
 Rechazame,3,4,5,1,1,2,4,3,2,4
-Quemándome de amor,4,4,4,1,2,2,2,2,3,4
-Hasta que te conocí (En vivo),3,5,1,2,5,2,5,4,5,5
+QuemÃ¡ndome de amor,4,4,4,1,2,2,2,2,3,4
+Hasta que te conocÃ­ (En vivo),3,5,1,2,5,2,5,4,5,5
 Causa y efecto,4,4,3,1,2,3,3,3,3,4
 Rosa Pastel,2,4,4,3,3,4,4,3,4,4
 Con todos menos conmigo,3,4,2,3,4,3,4,3,4,4
@@ -57,7 +57,7 @@ Drive,1,5,2,4,4,4,4,3,4,5
 Sweet Home Alabama,3,5,3,1,3,1,2,3,4,5
 Black Dog,5,3,5,1,4,1,2,3,5,5
 Happy Together,3,5,3,3,3,1,4,3,4,5
-(Don´t fear) The Reaper,3,5,4,4,2,2,3,3,3,4
+(Don't fear) The Reaper,3,5,4,4,2,2,3,3,3,4
 September,4,5,5,2,2,2,4,4,3,4
 Heroes,4,4,3,3,4,3,4,4,3,4
 Have you ever seen the rain,3,5,4,4,5,2,3,3,4,5
@@ -71,21 +71,21 @@ Shout at the devil,4,3,4,1,4,1,3,2,2,5
 Ramble On,3,4,2,3,3,1,4,5,5,5
 Living Thing,3,5,3,2,4,1,5,5,4,4
 Por unas Monedas,4,3,5,1,2,2,4,1,2,3
-Nadie como tú,3,4,5,1,3,2,4,2,3,4
+Nadie como tÃº,3,4,5,1,3,2,4,2,3,4
 Amor de Primavera,3,4,4,1,2,2,4,3,3,3
 Amor se escribe con llanto,3,5,4,2,4,3,3,3,4,4
-Mi pequeño amor,3,5,3,1,3,3,4,3,3,3
-Corazòn de acero,4,5,3,1,5,2,4,3,3,5
+Mi pequeÃ±o amor,3,5,3,1,3,3,4,3,3,3
+CorazÃ³n de acero,4,5,3,1,5,2,4,3,3,5
 La bilirrubina,4,4,4,1,3,2,4,3,3,4
-Un montón de estrellas,2,4,4,1,4,1,4,3,2,4
-Eres mi sueño,4,5,4,2,4,2,4,4,3,4
+Un montÃ³n de estrellas,2,4,4,1,4,1,4,3,2,4
+Eres mi sueÃ±o,4,5,4,2,4,2,4,4,3,4
 Si no la tengo,3,5,3,1,4,1,4,3,3,4
 Procura,4,4,5,1,2,1,4,3,2,3
 Hoja en blanco,3,5,4,1,3,1,4,3,2,4
-Me volví a acordar de ti,4,5,3,1,4,1,4,3,3,5
+Me volvÃ­ a acordar de ti,4,5,3,1,4,1,4,3,3,5
 Oye mujer,4,4,4,2,2,4,4,3,2,2
-Si tú no estas aquí,1,4,0,1,4,1,2,2,4,5
-Piel de azúcar,4,5,4,1,3,2,3,2,4,4
+Si tÃº no estas aquÃ­,1,4,0,1,4,1,2,2,4,5
+Piel de azÃºcar,4,5,4,1,3,2,3,2,4,4
 Lovesong,3,4,3,3,2,3,3,3,3,3
 Up Around The Bend,4,4,4,1,3,1,2,2,3,3
 Breathe,1,5,1,4,3,3,4,4,3,4
@@ -107,3 +107,7 @@ Around the World,2,4,4,3,0,5,4,2,0,0
 Children,1,5,4,4,0,5,3,3,0,0
 Hurt,1,3,1,2,3,1,1,2,2,3
 Gasolina,4,2,5,1,1,4,3,2,1,3
+Burn,5,4,5,1,3,1,4,4,4,4
+More than a Feeling,3,5,3,3,4,2,4,3,3,4
+Rock and Roll,5,4,5,1,3,1,3,3,4,4
+It's just a Thought,2,4,3,4,2,1,3,3,3,3
